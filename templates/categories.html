@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ <title>Amigurumi & Accessories Patterns</title>
+ <style>
+ /* Copy the entire <style> block from your original HTML file here */
+ body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+     background-color: #fafafa;
+     color: #333;
+    }
+
+    .hero {
+     background: linear-gradient(to bottom right, #ffe4f1, #f3e8ff, #e0f2ff);
+     padding: 80px 20px;
+     text-align: center;
+     border-bottom: 1px solid #ddd;
+    }
+    .hero h1 {
+     font-size: 50px;
+     margin-bottom: 15px;
+    }
+    .hero p {
+     font-size: 18px;
+     color: #555;
+     margin-bottom: 25px;
+    }
+    .btn {
+     padding: 12px 25px;
+     background-color: #d946ef;
+     color: white;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+ font-size: 16px;
+ }
+
+ .filters {
+ background-color: white;
+ position: sticky;
+top: 0;
+ border-bottom: 1px solid #ddd;
+ box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+ padding: 15px 20px;
+display: flex;
+ flex-wrap: wrap;
+ gap: 10px;
+ z-index: 10;
+ }
+
+ .filters input, .filters select {
+ padding: 10px;
+ border: 1px solid #ccc;
+ border-radius: 6px;
+ flex: 1;
+ min-width: 200px;
+ }
+
+.container {
+max-width: 1100px;
+margin: auto;
+ padding: 40px 20px;
+}
+
+ .grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+ gap: 20px;
+ }
+
+ .card {
+ border: 1px solid #ddd;
+ border-radius: 10px;
+ overflow: hidden;
+ background-color: white;
+ box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+transition: transform 0.2s ease;
+ }
+
+ .card:hover {
+ transform: scale(1.02);
+ }
+
+ .card img {
+ width: 100%;
+ height: 200px;
+ object-fit: cover;
+ }
+ .card-body {
+padding: 15px;
+ }
+
+ .card-title {
+ font-size: 20px;
+ margin-bottom: 5px;
+ font-weight: bold;
+ }
+
+ .card-author {
+ font-size: 14px;
+ color: #555;
+ margin-bottom: 10px;
+ }
+
+    .card-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 10px;
+    }
+
+    footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    background-color: white;
+    margin-top: 50px;
+    color: #777;
+    }
+ </style>
+</head>
+<body>
+
+    <div class="hero">
+    <h1>Amigurumi & Accessories Patterns</h1>
+    <p>Explore our cute amigurumi toys and stylish accessories patterns.</p>
+    <a href="index.html" class="btn">🏠 Back to All Patterns</a>
+  </div>
+
+    <div class="filters">
+    <input type="text" placeholder="Search patterns or authors...">
+        <select>
+      <option>Amigurumi & Accessories</option>
+      <option>Amigurumi</option>
+      <option>Accessories</option>
+    </select>
+    <select>
+      <option>All Levels</option>
+      <option>Beginner</option>
+      <option>Intermediate</option>
+      <option>Advanced</option>
+    </select>
+  </div>
+
+    <div class="container">
+    <div class="grid">
+
+            <div class="card">
+        <img src="https://images.unsplash.com/photo-1723719121605-5623e3a4f538?crop=entropy&cs=tinysrgb&w=1080" alt="Crochet Amigurumi Bunny">
+        <div class="card-body">
+          <div class="card-title">Adorable Amigurumi Bunny</div>
+          <div class="card-author">by Emma Rodriguez</div>
+          <div class="card-info">
+            <span>Intermediate</span>
+            <span>❤️ 412</span>
+          </div>
+        </div>
+      </div>
+
+            <div class="card">
+        <img src="https://images.unsplash.com/photo-1457545195570-67f207084966?crop=entropy&cs=tinysrgb&w=1080" alt="Crochet Chunky Scarf">
+        <div class="card-body">
+          <div class="card-title">Chunky Winter Scarf</div>
+          <div class="card-author">by Michael Thompson</div>
+          <div class="card-info">
+            <span>Beginner</span>
+            <span>❤️ 198</span>
+          </div>
+        </div>
+      </div>
+
+            <div class="card">
+        <img src="https://images.unsplash.com/photo-1690908435623-415f8e8b0759?crop=entropy&cs=tinysrgb&w=1080" alt="Crochet Tote Bag">
+        <div class="card-body">
+          <div class="card-title">Pastel Market Tote Bag</div>
+          <div class="card-author">by Olivia Martinez</div>
+          <div class="card-info">
+            <span>Beginner</span>
+            <span>❤️ 334</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <footer>
+    &copy; 2025 Crochet Creations. A community for crochet lovers.
+  </footer>
+
+</body>
+</html>
